@@ -1,0 +1,32 @@
+.Main{
+   margin-top: 0;
+   background-color:grey;
+   width: 1440px;
+   height: 1024px;
+}
+.area {
+    display: flex;
+    background-color: steelblue;
+    color: white;
+    width: 1440px;
+    height: 50px;
+    padding: 8px;
+}
+.title{
+    margin-top: 0;
+}
+
+.subtitle {
+  display: flex;
+  flex-direction: column;
+  align-items: center;  /* 子要素（枠）を中央に配置 */
+}
+
+.thread-box {
+  width: 700px;                   /* 枠の幅 */
+  border: 1px solid #ccc;
+  padding: 20px;
+  text-align: left;             /* 枠内のテキストは左寄せ */
+  background-color: #f9f9f9;
+  margin-bottom: 1px;
+}
